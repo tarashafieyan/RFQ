@@ -1,0 +1,6 @@
+@RFQ_HostAddress = http://localhost:5208
+
+GET {{RFQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
