@@ -1,4 +1,5 @@
-﻿namespace RFQ.Entities
+﻿using 
+namespace RFQ.Entities
 {
     public class RFQ
     {
@@ -7,7 +8,7 @@
         public string CustomerName { get; set; }
         public string Description { get; set; }
         public int Quantity { get; set; }
-        public DateTime ReceivedData { get; set; }
+        public DateTime ReceivedDate { get; set; }
         public DateTime ResponseDeadline { get; set; }
         public RFQStatus status { get; set; }
 
