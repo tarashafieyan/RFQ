@@ -4,9 +4,9 @@
     {
         New,
         InInquiry,
-        PriceRaeceived,
-        ReadyForPropposal,
-        PropasalSent,
+        PriceReceived,
+        ReadyForProposal,
+        ProposalSent,
         Won,
         Lost
     }

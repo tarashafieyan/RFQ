@@ -9,7 +9,7 @@ namespace RFQ.Entities
 
         }
         public DbSet<RFQ> RFQs { get; set; }
-        public DbSet<Supplier> suppliers { get; set; }
+        public DbSet<Supplier> Suppliers { get; set; }
 
     }
 }

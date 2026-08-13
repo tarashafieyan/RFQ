@@ -1,4 +1,4 @@
-﻿using 
+﻿using System;
 namespace RFQ.Entities
 {
     public class RFQ
@@ -10,7 +10,7 @@ namespace RFQ.Entities
         public int Quantity { get; set; }
         public DateTime ReceivedDate { get; set; }
         public DateTime ResponseDeadline { get; set; }
-        public RFQStatus status { get; set; }
+        public RFQStatus Status { get; set; }
 
     }
 }
