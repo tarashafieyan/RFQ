@@ -1,7 +1,7 @@
 ﻿using System;
 namespace RFQ.Entities
 {
-    public class RFQ
+    public class RFQEntity
     {
         public int Id { get; set; }
         public string RFQNumber { get; set;  }
