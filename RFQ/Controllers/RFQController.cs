@@ -25,14 +25,14 @@ namespace RFQ.Controllers
             return CreatedAtAction(nameof(GetRFQ), new { id = rfq.Id }, rfq);
         }
 
-        // GET: api/RFQs
+
         [HttpGet]
         public async Task<ActionResult<IEnumerable<RFQEntity>>> GetRFQs()
         {
             return await _context.RFQs.ToListAsync();
         }
 
-        // GET: api/RFQs/5
+
         [HttpGet("{id}")]
         public async Task<ActionResult<RFQEntity>> GetRFQ(int id)
         {
@@ -46,7 +46,6 @@ namespace RFQ.Controllers
             return rfq;
         }
 
-        // PUT: api/RFQs/5
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateRFQ(int id, RFQEntity rfq)
         {
@@ -74,7 +73,7 @@ namespace RFQ.Controllers
             return NoContent();
         }
 
-        // DELETE: api/RFQs/5
+  
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteRFQ(int id)
         {
