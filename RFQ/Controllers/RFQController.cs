@@ -6,6 +6,7 @@ namespace RFQ.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+
     public class RFQsController : ControllerBase
     {
         private readonly AppDbContext _context;
@@ -16,6 +17,7 @@ namespace RFQ.Controllers
         }
 
         
+
         [HttpPost]
         public async Task<ActionResult<RFQEntity>> CreateRFQ(RFQEntity rfq)
         {
