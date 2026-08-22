@@ -5,8 +5,10 @@ namespace RFQ.Entities
     {
         public int Id { get; set; }
         public string RFQNumber { get; set;  }
-        public string CustomerName { get; set; }
-        public string Description { get; set; }
+        public string CustomerName 
+        { get; set; }
+        public string Description 
+        { get; set; }
         public int Quantity { get; set; }
         public DateTime ReceivedDate 
         { get; set; }
